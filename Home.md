@@ -41,3 +41,4 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 </table>
 
 <img src="https://github.com/dansalado/aws-ksm/blob/master/wiki_svg/header.svg"/>
+<img src="https://github.com/dansalado/aws-ksm/blob/master/wiki_svg/popup.svg"/>
